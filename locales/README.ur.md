@@ -158,7 +158,7 @@
 |:---:|:---:|
 | گٹ ہب پروفائل ویو کاؤنٹر۔ | <a href="#live-stats"><img src="https://komarev.com/ghpvc/?username=saad2134" alt="پروفائل کے مناظر" title="گٹ ہب پروفائل ویو کاؤنٹر" width="150" height="30"></a> |
 | میری ریپوزٹریز میں سب سے زیادہ استعمال ہونے والی زبانیں۔ | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api/top-langs?username=saad2134&show_icons=true&locale=en&layout=compact&langs_count=18&theme=dark" alt="سعد کے زبان کے اعداد و شمار" /></a> |
-| گٹ ہب کے اعداد و شمار۔ | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api/username=saad2134&show_icons=true&locale=en&theme=dark&show=discussions_answered,prs_merged,reviews&include_all_commits=true" alt="سعد کے گٹ ہب کے اعداد و شمار" /></a> |
+| گٹ ہب کے اعداد و شمار۔ | <a href="#live-stats"><img src="../assets/stats/github-stats-en.svg" alt="سعد کے گٹ ہب کے اعداد و شمار" /></a> |
 | گٹ ہب اسٹریک۔ | <a href="#live-stats"><img src="https://github-readme-streak-stats-davevad93s-projects.vercel.app/?user=saad2134&theme=dark" alt="سعد کی گٹ ہب اسٹریک" /></a>  |
 | گٹ ہب شراکت داری کا گراف۔ | <a href="#live-stats"><img src="https://github-activity-graph.vercel.app/graph?username=saad2134&theme=github-dark&color=FFFFFF&line=FFFFFF&point=FFFFFF&title_color=FFFFFF&area=true" alt="سعد کا گٹ ہب گراف" /></a>  |
 

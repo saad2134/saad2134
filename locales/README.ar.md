@@ -158,7 +158,7 @@
 |:---:|:---:|
 | عدد زيارات ملفي الشخصي | <a href="#live-stats"><img src="https://komarev.com/ghpvc/?username=saad2134" alt="Profile views" title="GitHub profile view count" width="150" height="30"></a> |
 | أكثر اللغات استخدامًا في مستودعاتي | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api/top-langs?username=saad2134&show_icons=true&locale=ar&layout=compact&langs_count=18&theme=dark" alt="إحصائيات اللغات" /></a> |
-| إحصائيات GitHub | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api?username=saad2134&show_icons=true&locale=ar&theme=dark&show=discussions_answered,prs_merged,reviews&include_all_commits=true" alt="إحصائيات GitHub" /></a> |
+| إحصائيات GitHub | <a href="#live-stats"><img src="../assets/stats/github-stats-ar.svg" alt="إحصائيات GitHub" /></a> |
 | سلسلة النشاط (Streak) | <a href="#live-stats"><img src="https://github-readme-streak-stats-davevad93s-projects.vercel.app/?user=saad2134&theme=dark" alt="GitHub Streak" /></a> |
 | رسم بياني للمساهمات | <a href="#live-stats"><img src="https://github-activity-graph.vercel.app/graph?username=saad2134&theme=github-dark&color=FFFFFF&line=FFFFFF&point=FFFFFF&title_color=FFFFFF&area=true" alt="مخطط المساهمات" /></a> |
 

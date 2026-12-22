@@ -158,7 +158,7 @@
 |:---:|:---:|
 | Contador de visitas al perfil de GitHub | <a href="#live-stats"><img src="https://komarev.com/ghpvc/?username=saad2134" alt="Profile views" title="GitHub profile view count" width="150" height="30"></a> |
 | Lenguajes más utilizados | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api/top-langs?username=saad2134&show_icons=true&locale=es&layout=compact&langs_count=18&theme=dark" alt="Saad's Language stats" /></a> |
-| Estadísticas de GitHub | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api?username=saad2134&show_icons=true&locale=es&theme=dark&show=discussions_answered,prs_merged,reviews&include_all_commits=true" alt="Saad's GitHub stats" /></a> |
+| Estadísticas de GitHub | <a href="#live-stats"><img src="../assets/stats/github-stats-es.svg" alt="Saad's GitHub stats" /></a> |
 | Racha en GitHub | <a href="#live-stats"><img src="https://github-readme-streak-stats-davevad93s-projects.vercel.app/?user=saad2134&theme=dark" alt="Saad's GitHub streak" /></a>  |
 | Gráfico de contribuciones | <a href="#live-stats"><img src="https://github-activity-graph.vercel.app/graph?username=saad2134&theme=github-dark&color=FFFFFF&line=FFFFFF&point=FFFFFF&title_color=FFFFFF&area=true" alt="Saad's GitHub Contribution Graph" /></a>  |
 

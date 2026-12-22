@@ -158,7 +158,7 @@
 |:---:|:---:|
 | Penghitung tampilan profil GitHub. | <a href="#live-stats"><img src="https://komarev.com/ghpvc/?username=saad2134" alt="Tampilan profil" title="Penghitung tampilan profil GitHub" width="150" height="30"></a> |
 | Bahasa yang paling banyak digunakan di repositori saya. | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api/top-langs?username=saad2134&show_icons=true&locale=id&layout=compact&langs_count=18&theme=dark" alt="Statistik Bahasa Saad" /></a> |
-| Statistik GitHub. | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api?username=saad2134&show_icons=true&locale=id&theme=dark&show=discussions_answered,prs_merged,reviews&include_all_commits=true" alt="Statistik GitHub Saad" /></a> |
+| Statistik GitHub. | <a href="#live-stats"><img src="../assets/stats/github-stats-id.svg" alt="Statistik GitHub Saad" /></a> |
 | Streak GitHub. | <a href="#live-stats"><img src="https://github-readme-streak-stats-davevad93s-projects.vercel.app/?user=saad2134&theme=dark" alt="Streak GitHub Saad" /></a>  |
 | Grafik Kontribusi GitHub. | <a href="#live-stats"><img src="https://github-activity-graph.vercel.app/graph?username=saad2134&theme=github-dark&color=FFFFFF&line=FFFFFF&point=FFFFFF&title_color=FFFFFF&area=true" alt="Grafik Kontribusi GitHub Saad" /></a>  |
 

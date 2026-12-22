@@ -158,7 +158,7 @@
 |:---:|:---:|
 | GitHub 个人主页访问量 | <a href="#live-stats"><img src="https://komarev.com/ghpvc/?username=saad2134" alt="Profile views" title="GitHub profile view count" width="150" height="30"></a> |
 | 仓库中使用最多的语言 | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api/top-langs?username=saad2134&show_icons=true&locale=cn&layout=compact&langs_count=18&theme=dark" alt="Saad's Language stats" /></a> |
-| GitHub 统计 | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api?username=saad2134&show_icons=true&locale=cn&theme=dark&show=discussions_answered,prs_merged,reviews&include_all_commits=true" alt="Saad's GitHub stats" /></a> |
+| GitHub 统计 | <a href="#live-stats"><img src="../assets/stats/github-stats-cn.svg" alt="Saad's GitHub stats" /></a> |
 | GitHub 连续打卡 | <a href="#live-stats"><img src="https://github-readme-streak-stats-davevad93s-projects.vercel.app/?user=saad2134&theme=dark" alt="Saad's GitHub streak" /></a>  |
 | GitHub 贡献图 | <a href="#live-stats"><img src="https://github-activity-graph.vercel.app/graph?username=saad2134&theme=github-dark&color=FFFFFF&line=FFFFFF&point=FFFFFF&title_color=FFFFFF&area=true" alt="Saad's GitHub Contribution Graph" /></a>  |
 

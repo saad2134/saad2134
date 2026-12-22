@@ -158,7 +158,7 @@
 |:---:|:---:|
 | GitHub プロフィール閲覧数カウンター。 | <a href="#live-stats"><img src="https://komarev.com/ghpvc/?username=saad2134" alt="プロフィール閲覧数" title="GitHub プロフィール閲覧数カウンター" width="150" height="30"></a> |
 | リポジトリで最も使用されている言語。 | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api/top-langs?username=saad2134&show_icons=true&locale=ja&layout=compact&langs_count=18&theme=dark" alt="Saadの言語統計" /></a> |
-| GitHub 統計。 | <a href="#live-stats"><img src="https://github-readme-stats-davevad93s-projects.vercel.app/api/username=saad2134&show_icons=true&locale=ja&theme=dark&show=discussions_answered,prs_merged,reviews&include_all_commits=true" alt="SaadのGitHub統計" /></a> |
+| GitHub 統計。 | <a href="#live-stats"><img src="../assets/stats/github-stats-ja.svg" alt="SaadのGitHub統計" /></a> |
 | GitHub ストリーク。 | <a href="#live-stats"><img src="https://github-readme-streak-stats-davevad93s-projects.vercel.app/?user=saad2134&theme=dark" alt="SaadのGitHubストリーク" /></a>  |
 | GitHub コントリビューショングラフ。 | <a href="#live-stats"><img src="https://github-activity-graph.vercel.app/graph?username=saad2134&theme=github-dark&color=FFFFFF&line=FFFFFF&point=FFFFFF&title_color=FFFFFF&area=true" alt="SaadのGitHubコントリビューショングラフ" /></a>  |
 
